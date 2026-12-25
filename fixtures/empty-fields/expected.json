@@ -1,0 +1,12 @@
+[
+  {
+    "sku": "001",
+    "quantity": "0",
+    "note": ""
+  },
+  {
+    "sku": "002",
+    "quantity": "",
+    "note": "pending"
+  }
+]
