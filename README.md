@@ -2,6 +2,10 @@
 
 Can a CSV importer keep `0012` intact, read a quoted comma and handle an embedded line break? Try eight small UTF-8 fixtures with expected JSON or CSV output. The checker runs locally using Python 3.9+ and its standard library.
 
+## Practice without Python
+
+[Try five spreadsheet exercises](practice/README.md) with the included CSV, JSON and Excel files. Compare two workbooks after the rows move, keep leading zeros and decide which duplicate to remove. [Download the printable worksheet and files](https://formatgrove.com/samples/spreadsheet-practice.zip) or [subscribe to the guide feed](https://formatgrove.com/guides.xml).
+
 ## Run a check in under a minute
 
 1. Open [the CSV input](fixtures/csv-to-json/input.csv) in raw view. Copy it into your converter or [CSV to JSON](https://formatgrove.com/csv-to-json).
