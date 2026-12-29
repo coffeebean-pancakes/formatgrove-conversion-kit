@@ -1,0 +1,14 @@
+fg-csv-lab{display:block;box-sizing:border-box;color-scheme:light dark;background:light-dark(#f2faf7,#112b2b);color:light-dark(#123939,#e1fff5);padding:clamp(14px,4vw,30px);border-radius:18px;font:16px/1.5 system-ui;text-align:left;margin:1em auto;max-width:44rem}
+[data-theme=dark] fg-csv-lab{color-scheme:dark}
+[data-theme=light] fg-csv-lab{color-scheme:light}
+fg-csv-lab p:first-child{font-size:.8em;letter-spacing:.1em;text-transform:uppercase;font-weight:750;margin:0;color:inherit}
+fg-csv-lab fieldset{border:0;padding:0;margin:0;min-width:0}
+fg-csv-lab legend{padding:0;margin-bottom:10px;font:650 1.1em/1.4 system-ui;color:inherit}
+fg-csv-lab pre{padding:14px;border-radius:12px;background:light-dark(white,#081919);font:15px/1.6 monospace;overflow:auto}
+fg-csv-lab button{background:light-dark(white,#163a38);color:inherit;border:1px solid #64938a;padding:10px 15px;font:600 1em/1.45 system-ui;cursor:pointer;border-radius:12px;margin:3px 6px 3px 0;white-space:normal;height:auto}
+fg-csv-lab button[hidden]{display:none}
+fg-csv-lab button:focus-visible,fg-csv-lab button:hover{outline:2px solid currentColor;outline-offset:2px}
+fg-csv-lab button[aria-disabled]{cursor:default}
+fg-csv-lab button[data-chosen],fg-csv-lab>button{background:#00624f;color:white}
+fg-csv-lab [role=status]{color:inherit;font-size:1em}
+fg-csv-lab [role=status]:empty{margin:0}

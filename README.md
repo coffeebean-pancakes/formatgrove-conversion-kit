@@ -6,6 +6,10 @@ Can a CSV importer keep `0012` intact, read a quoted comma and handle an embedde
 
 [Try five spreadsheet exercises](practice/README.md) with the included CSV, JSON and Excel files. Compare two workbooks after the rows move, keep leading zeros and decide which duplicate to remove. [Download the printable worksheet and files](https://formatgrove.com/samples/spreadsheet-practice.zip) or [subscribe to the guide feed](https://formatgrove.com/guides.xml).
 
+## Teach CSV in five minutes
+
+[Open the CSV reading lab](https://formatgrove.com/csv-reading-lab?via=github) or [self-host the quiz](csv-lab/README.md). Four field observations cover quoted commas, multiline records, escaped quotes and empty counts. The folder includes a paper exercise and answer key.
+
 ## Run a check in under a minute
 
 1. Open [the CSV input](fixtures/csv-to-json/input.csv) in raw view. Copy it into your converter or [CSV to JSON](https://formatgrove.com/csv-to-json).
