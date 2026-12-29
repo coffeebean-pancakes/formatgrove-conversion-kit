@@ -1,0 +1,35 @@
+name: Check FormatGrove integrations
+on:
+  push:
+    paths:
+      - 'quality/**'
+      - '.github/workflows/quality.yml'
+  workflow_dispatch:
+permissions:
+  contents: read
+jobs:
+  examples:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - name: Compare CLI results and test both failure modes
+        run: python3 quality/tests/check.py
+      - name: Check valid inventory
+        id: good
+        uses: ./quality
+        with:
+          data: quality/examples/inventory.csv
+          rules: quality/examples/inventory.json
+      - name: Check fictional errors in advisory mode
+        id: bad
+        uses: ./quality
+        with:
+          data: quality/examples/issues.csv
+          rules: quality/examples/inventory.json
+          fail-on-issues: 'false'
+      - name: Confirm the reported counts
+        if: steps.good.outputs.status != 'Passed' || steps.bad.outputs.status != 'Failed' || steps.bad.outputs.flagged != '2'
+        run: exit 1

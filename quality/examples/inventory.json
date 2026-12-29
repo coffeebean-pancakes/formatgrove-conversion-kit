@@ -1,0 +1,11 @@
+{
+  "version": 1,
+  "name": "Inventory",
+  "rules": [
+    {"column":"sku","type":"required"},
+    {"column":"sku","type":"unique"},
+    {"column":"quantity","type":"required"},
+    {"column":"quantity","type":"integer"},
+    {"column":"quantity","type":"range","arg":"0,1000000"}
+  ]
+}

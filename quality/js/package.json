@@ -1,0 +1,13 @@
+{
+  "name": "formatgrove-quality",
+  "version": "1.0.0",
+  "description": "Local CSV and TSV checks using FormatGrove version 1 rules",
+  "private": true,
+  "main": "./index.cjs",
+  "module": "./index.mjs",
+  "types": "./index.d.ts",
+  "exports": {".":{"types":"./index.d.ts","import":"./index.mjs","require":"./index.cjs"}},
+  "bin": {"formatgrove-quality":"./cli.cjs"},
+  "engines":{"node":">=18"},
+  "files":["index.cjs","index.mjs","index.d.ts","cli.cjs","NOTICE"]
+}

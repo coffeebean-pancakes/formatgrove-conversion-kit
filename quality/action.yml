@@ -1,0 +1,22 @@
+name: FormatGrove data quality
+description: Check one CSV or TSV against FormatGrove rules and expose aggregate counts
+inputs:
+  data:
+    description: Workspace-relative CSV or TSV path
+    required: true
+  rules:
+    description: Workspace-relative version 1 rule set
+    required: true
+  fail-on-issues:
+    description: Set to false to allow row failures. Blocked or invalid checks always fail.
+    default: 'true'
+outputs:
+  status:
+    description: Passed, Failed or Blocked
+  records:
+    description: Number of data records
+  flagged:
+    description: Number of distinct rows with rule failures
+runs:
+  using: node24
+  main: action.cjs

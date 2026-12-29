@@ -1,3 +1,6 @@
 __pycache__/
 .DS_Store
 actual.*
+quality/python/*.egg-info/
+quality/python/build/
+quality/python/dist/
