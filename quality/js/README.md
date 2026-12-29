@@ -1,6 +1,6 @@
 # FormatGrove Quality for JavaScript
 
-Install the downloaded archive with `npm install ./formatgrove-quality-1.0.0.tgz` in a Node 18+ project. From the suite folder, use `npm install ./js`. No registry account or service key is needed.
+Install the downloaded archive with `npm install ./formatgrove-quality-1.0.1.tgz` in a Node 18+ project. From the suite folder, use `npm install ./js`. No registry account or service key is needed.
 
 ```js
 import { validateCsv, validateRows } from 'formatgrove-quality'

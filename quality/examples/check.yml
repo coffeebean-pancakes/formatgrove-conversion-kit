@@ -9,7 +9,7 @@ jobs:
       - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
         with:
           persist-credentials: false
-      - uses: coffeebean-pancakes/formatgrove-conversion-kit/quality@quality-v1.0.0
+      - uses: coffeebean-pancakes/formatgrove-conversion-kit/quality@quality-v1.0.1
         with:
           data: inventory.csv
           rules: inventory.json

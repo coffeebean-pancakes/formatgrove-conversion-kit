@@ -1,13 +1,27 @@
 [build-system]
-requires = ["setuptools>=64", "wheel"]
+requires = ["setuptools>=77", "wheel"]
 build-backend = "setuptools.build_meta"
 
 [project]
 name = "formatgrove-quality"
-version = "1.0.0"
+version = "1.0.1"
 description = "Validate CSV and TSV locally with FormatGrove rules"
 requires-python = ">=3.9"
 readme = "README.md"
+
+license = "MIT"
+license-files = ["LICENSE"]
+keywords = ["csv", "tsv", "validation", "data-quality"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Operating System :: OS Independent"
+]
+
+[project.urls]
+Homepage = "https://formatgrove.com/developer-integrations"
+Source = "https://github.com/coffeebean-pancakes/formatgrove-conversion-kit/tree/main/quality/python"
+Issues = "https://github.com/coffeebean-pancakes/formatgrove-conversion-kit/issues"
 
 [project.scripts]
 formatgrove-quality = "formatgrove_quality.__main__:main"

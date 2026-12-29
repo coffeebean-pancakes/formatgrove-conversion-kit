@@ -1,6 +1,6 @@
 # FormatGrove Quality for Python
 
-Install the downloaded wheel with `python -m pip install ./formatgrove_quality-1.0.0-py3-none-any.whl`. Requires Python 3.9+ and has no third-party runtime dependencies.
+Install the downloaded wheel with `python -m pip install ./formatgrove_quality-1.0.1-py3-none-any.whl`. Requires Python 3.9+ and has no third-party runtime dependencies.
 
 ```python
 from formatgrove_quality import validate_csv, validate_rows

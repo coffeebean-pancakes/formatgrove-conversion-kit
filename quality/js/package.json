@@ -1,13 +1,49 @@
 {
   "name": "formatgrove-quality",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Local CSV and TSV checks using FormatGrove version 1 rules",
-  "private": true,
   "main": "./index.cjs",
   "module": "./index.mjs",
   "types": "./index.d.ts",
-  "exports": {".":{"types":"./index.d.ts","import":"./index.mjs","require":"./index.cjs"}},
-  "bin": {"formatgrove-quality":"./cli.cjs"},
-  "engines":{"node":">=18"},
-  "files":["index.cjs","index.mjs","index.d.ts","cli.cjs","NOTICE"]
+  "exports": {
+    ".": {
+      "types": "./index.d.ts",
+      "import": "./index.mjs",
+      "require": "./index.cjs"
+    }
+  },
+  "bin": {
+    "formatgrove-quality": "./cli.cjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "index.cjs",
+    "index.mjs",
+    "index.d.ts",
+    "cli.cjs",
+    "NOTICE"
+  ],
+  "license": "MIT",
+  "homepage": "https://formatgrove.com/developer-integrations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/coffeebean-pancakes/formatgrove-conversion-kit.git",
+    "directory": "quality/js"
+  },
+  "bugs": {
+    "url": "https://github.com/coffeebean-pancakes/formatgrove-conversion-kit/issues"
+  },
+  "keywords": [
+    "csv",
+    "tsv",
+    "validation",
+    "data-quality",
+    "cli"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  }
 }

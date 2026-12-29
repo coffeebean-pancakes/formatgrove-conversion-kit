@@ -43,3 +43,7 @@ Use a version 1 JSON object with a name and 1–30 rules. Each rule has column, 
 | trim | Flag surrounding whitespace |
 
 Use UTF-8 comma CSV or tab TSV with a header and rectangular records. The CLI selects tabs for .tsv. Limits are 5 MB per data file, 128 KB per rules file, 100 columns, 10,000 data rows and 100,000 data cells. Python also honors its csv module field length limit. Avoid malformed quoting and mixed line endings because the parsers may interpret them differently. Range bounds use floating point. Keep long IDs as strings. Row APIs expect strings including headers. Both CLI packages install an executable named formatgrove-quality. Use a Python virtual environment or explicit runtime commands when using both.
+
+## License
+
+[MIT](LICENSE) covers the FormatGrove developer suite in this directory, including both packages, the Action and examples. The bundled Papa Parse code retains its own [MIT notice](js/NOTICE). This license does not extend to the rest of the repository or website.
